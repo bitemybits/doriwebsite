@@ -32,8 +32,7 @@ h1 em{color:#22715d}
 .location svg:first-child{color:var(--accent)}
 .location svg:last-child,.directions svg{width:17px;transform:rotate(-45deg)}
 .portrait{position:relative;margin:0 4% 0 2%}
-.portrait img{display:block;width:100%;height:clamp(452px,39vw,540px);object-fit:cover;object-position:center 33%;border-radius:50% 50% 14px 14px / 44% 44% 14px 14px}
-.portrait:before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:50% 50% 16px 16px / 44% 44% 16px 16px;border:1px solid #bd633a;z-index:-1}
+.portrait img{display:block;width:100%;height:clamp(452px,39vw,540px);object-fit:cover;object-position:center 33%;border-radius:12px}
 #servizi,#studio,#contatti{padding:80px 0}
 #servizi{background:white}
 h2{font-size:clamp(42px,4.2vw,60px);line-height:1.07;letter-spacing:-.04em}
