@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://doriwebsite.pages.dev/sitemap.xml
