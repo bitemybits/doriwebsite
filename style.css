@@ -1,0 +1,116 @@
+:root{--ink:#103f38;--cream:#fbf8ef;--muted:#465e58;--accent:#a14524}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.55 Arial,sans-serif}
+.wrap{width:min(1140px,89%);margin:auto}
+a{color:inherit;text-underline-offset:4px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #db763c;outline-offset:4px}
+.skip{position:absolute;left:-100vw}
+.skip:focus{left:1rem;background:white;padding:10px}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{border-bottom:1px solid #15392921}
+nav,.actions,.btn,.location,.directions,footer{display:flex;align-items:center;gap:12px}
+nav{min-height:88px;gap:clamp(20px,3vw,46px);font-size:15px;font-weight:600}
+nav a,.btn,.location{text-decoration:none}
+.brand{display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:center;font: bold 24px/1.12 Georgia,serif;margin-right:auto;letter-spacing:-.7px}
+.brand img{grid-row:span 2}
+.brand small{font:700 10px Arial,sans-serif;letter-spacing:2px}
+.btn{display:inline-flex;background:var(--ink);color:white;border:1.5px solid var(--ink);padding:0 23px;min-height:52px;border-radius:30px;justify-content:center;font-weight:600;gap:10px}
+nav .btn{min-height:44px;padding:0 19px}
+.outline{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{background:#236252;color:white;border-color:#236252}
+.hero,#studio,.contact{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:7%}
+.hero{padding:58px 0 68px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(64px,7.4vw,104px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.055em}
+h1 em{color:#22715d}
+.label{font-size:12px;letter-spacing:2.4px;font-weight:700;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px;margin-bottom:19px}
+.label:before{content:"";width:32px;height:2px;background:#d27140}
+.lead{font-size:clamp(18px,1.45vw,21px);color:var(--muted);max-width:490px;margin:26px 0 30px}
+.actions{flex-wrap:wrap}
+.location{margin-top:26px;font-size:15px;gap:8px;width:fit-content}
+.location svg:first-child{color:var(--accent)}
+.location svg:last-child,.directions svg{width:17px;transform:rotate(-45deg)}
+.portrait{position:relative;margin:0 4% 0 2%}
+.portrait img{display:block;width:100%;height:clamp(452px,39vw,540px);object-fit:cover;object-position:center 33%;border-radius:50% 50% 14px 14px / 44% 44% 14px 14px}
+.portrait:before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:50% 50% 16px 16px / 44% 44% 16px 16px;border:1px solid #bd633a;z-index:-1}
+#servizi,#studio,#contatti{padding:80px 0}
+#servizi{background:white}
+h2{font-size:clamp(42px,4.2vw,60px);line-height:1.07;letter-spacing:-.04em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:38px 0 24px}
+article,details{padding:26px;border:1px solid #d8e0dc;border-radius:15px}
+article svg{width:32px;height:32px;color:#24745c;stroke-width:1.5}
+h3{font-size:21px;letter-spacing:-.5px;margin:12px 0 6px}
+article p,.note,ol{color:var(--muted)}
+details{background:var(--cream);border:0}
+summary{font-size:18px;font-weight:600;cursor:pointer}
+ol{margin-bottom:0;padding-left:22px}
+.photos{display:grid;grid-template-columns:1.3fr 1fr;gap:12px;grid-template-rows:repeat(2,clamp(190px,16vw,240px))}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.photos img:first-child{grid-row:span 2}
+.note{font-size:14px;max-width:390px;margin-top:16px}
+#contatti{background:var(--ink);color:var(--cream)}
+.contact{align-items:start;font-size:17px}
+.contact h2{margin-bottom:30px;font-size:44px}
+address{font-style:normal}
+.directions{margin:8px 0 22px;width:fit-content}
+.contact a{overflow-wrap:anywhere}
+.contact a:hover{color:#ffce91}
+.contact .actions{margin-top:24px}
+.contact .btn:first-child,.contact .btn:hover{background:var(--cream);color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{border-bottom:1px solid #ffffff38;padding:9px 0;text-align:left}
+td{text-align:right}
+footer{padding:24px 0;justify-content:space-between;font-size:14px}
+footer a{white-space:nowrap}
+@media(max-width:980px){
+  nav{gap:18px}
+  .hero,#studio,.contact{gap:4%}
+  .btn{font-size:15px;padding:0 15px}
+  .grid{grid-template-columns:1fr 1fr}
+  .portrait img{height:430px}
+  .contact .actions{gap:6px}
+}
+@media(max-width:820px){
+  nav{flex-wrap:wrap;padding:16px 0;justify-content:space-between;gap:15px}
+  nav .btn{order:-1}
+  .brand{order:-2;width:55%}
+  .hero,#studio,.contact{grid-template-columns:1fr;gap:38px}
+  .hero,#studio,#servizi,#contatti{padding:42px 0}
+  .wrap{max-width:610px}
+  .portrait{margin:0 auto 10px;width:92%;max-width:440px}
+  .portrait img{height:auto;aspect-ratio:1/1.06}
+  .lead{margin:18px 0 24px}
+  .location{margin-top:18px}
+  .photos{order:1}
+  .contact .actions{gap:10px}
+  footer{flex-direction:column;align-items:start}
+}
+@media(max-width:560px){
+  .brand{font-size:19px;column-gap:6px;width:auto}
+  .brand small{font-size:8px;letter-spacing:1.4px}
+  .brand img{width:36px;height:36px}
+  nav{font-size:14px;gap:14px 4px}
+  nav .btn{font-size:13px;padding:0 10px;min-height:40px;gap:5px}
+  nav .btn svg{width:17px}
+  h1{font-size:clamp(48px,15.4vw,78px)}
+  .grid{grid-template-columns:1fr;margin-top:24px;gap:12px}
+  article{padding:20px;display:grid;grid-template-columns:30px 1fr;gap:4px 14px}
+  article svg{grid-row:span 2;width:28px;height:28px}
+  h3{margin:0;font-size:19px}
+  .actions .btn{flex:auto;padding:0 9px;gap:6px;font-size:14px}
+  .contact h2,h2{font-size:38px}
+  table{font-size:14px}
+  .photos{grid-template-rows:repeat(2,155px)}
+}
+@media(max-width:365px){
+  nav .btn svg{display:none}
+  .actions .btn{width:100%}
+  .location{font-size:14px}
+}
+.links{display:flex;align-items:center;gap:inherit}
+@media(max-width:820px){
+  .links{flex-basis:100%;justify-content:space-between}
+  .brand{width:auto}
+}
+.hours-note{border-left:3px solid #ffc17e;padding-left:15px;margin:0 0 18px;font-size:16px}
