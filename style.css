@@ -129,3 +129,42 @@ body:has(#map[open]){overflow:hidden}
 .service section{padding:28px 0;border-top:1px solid #c9dbd3}
 .service h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
 .service p{color:var(--muted)}
+
+.language{border:1px solid #8caea2;border-radius:24px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 13px;min-height:44px}
+.language:hover{background:white}
+.language svg{width:18px}
+.service .lead{margin:20px 0;max-width:740px}
+.service .office{margin:14px 0 28px;font-size:16px}
+.service .note{max-width:100%;margin:12px 0}
+.checklist{background:white;border:1px solid #d8e0dc;border-radius:15px;padding:0 22px;margin:18px 0 0;list-style:none}
+.checklist li+li{border-top:1px solid #d8e0dc}
+.checklist label{display:flex;align-items:start;gap:14px;padding:17px 0;cursor:pointer;color:var(--muted);font-size:16px}
+.checklist input{width:21px;height:21px;flex:none;accent-color:var(--ink);margin:3px 0 0;cursor:pointer}
+.checklist strong{display:block;color:var(--ink);font-size:18px;margin-bottom:3px}
+.checklist label:has(:checked) strong{color:#22715d}
+.service details{background:white;padding:17px 20px;border:1px solid #d8e0dc;margin:10px 0}
+.service details p{font-size:16px;margin-top:8px}
+.service .book{background:#e6f0e9;padding:clamp(18px,4vw,32px);border:0;border-radius:15px;margin-bottom:25px}
+.book .actions{margin-top:20px}
+@media(min-width:821px) and (max-width:1100px){nav{gap:12px;font-size:14px}.brand{font-size:20px}nav .btn{padding:0 12px}}
+@media(max-width:900px){
+ nav.wrap{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0}
+ nav .brand{width:auto;order:-2}
+ nav .language{order:-1;font-size:14px;padding:0 11px}
+ nav .links{justify-content:space-between;grid-column:1/-1}
+ nav .btn{display:none}
+ .service{padding:26px 0 40px}
+ .service h1{margin-top:22px}
+}
+@media(max-width:560px){
+ .service .actions .btn{width:100%}
+ .service .actions{gap:8px}
+ .service .actions .outline{min-height:44px}
+ .checklist{padding:0 14px}
+ .checklist label{gap:10px}
+ nav .links{font-size:13px}
+ .hero h1{font-size:clamp(43px,14vw,78px)}
+}
+@media(max-width:355px){.language svg{display:none}.brand{font-size:17px}nav .links{font-size:12px}}
+@media(max-width:900px){nav .links{gap:8px}.hero .actions .btn{flex:auto}}
+@media(max-width:560px){.hero .actions .btn{width:100%}.hero .actions .outline{order:-1;background:var(--ink);color:white}.hero .actions a:first-child{background:transparent;color:var(--ink)}}
