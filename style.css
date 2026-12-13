@@ -8,13 +8,13 @@ a:hover{color:var(--accent)}
 .skip{position:absolute;left:-100vw}
 .skip:focus{left:1rem;background:white;padding:10px}
 svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-header{border-bottom:1px solid #15392921}
+header{background:white;border-bottom:1px solid #15392921}
 nav,.actions,.btn,.location,.directions,footer{display:flex;align-items:center;gap:12px}
 nav{min-height:88px;gap:clamp(20px,3vw,46px);font-size:15px;font-weight:600}
 nav a,.btn,.location{text-decoration:none}
-.brand{display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:center;font: bold 24px/1.12 Georgia,serif;margin-right:auto;letter-spacing:-.7px}
-.brand img{grid-row:span 2}
-.brand small{font:700 10px Arial,sans-serif;letter-spacing:2px}
+.brand{display:flex;column-gap:14px;align-items:center;font: bold 24px/1.12 Georgia,serif;margin-right:auto;letter-spacing:-.7px}
+.brand img{display:block;width:90px;height:auto;flex:none}
+.brand small{display:block;margin-top:4px;font:700 10px Arial,sans-serif;letter-spacing:2px}
 .btn{display:inline-flex;background:var(--ink);color:white;border:1.5px solid var(--ink);padding:0 23px;min-height:52px;border-radius:30px;justify-content:center;font-weight:600;gap:10px}
 nav .btn{min-height:44px;padding:0 19px}
 .outline{background:transparent;color:inherit;border-color:currentColor}
@@ -32,7 +32,7 @@ h1 em{color:#22715d}
 .location svg:first-child{color:var(--accent)}
 .location svg:last-child,.directions svg{width:17px;transform:rotate(-45deg)}
 .portrait{position:relative;margin:0 4% 0 2%}
-.portrait img{display:block;width:100%;height:clamp(452px,39vw,540px);object-fit:cover;object-position:center 33%;border-radius:12px}
+.portrait img{display:block;width:100%;height:auto;border-radius:12px}
 #servizi,#studio,#contatti{padding:80px 0}
 #servizi{background:white}
 h2{font-size:clamp(42px,4.2vw,60px);line-height:1.07;letter-spacing:-.04em}
@@ -67,7 +67,6 @@ footer a{white-space:nowrap}
   .hero,#studio,.contact{gap:4%}
   .btn{font-size:15px;padding:0 15px}
   .grid{grid-template-columns:1fr 1fr}
-  .portrait img{height:430px}
   .contact .actions{gap:6px}
 }
 @media(max-width:820px){
@@ -78,7 +77,6 @@ footer a{white-space:nowrap}
   .hero,#studio,#servizi,#contatti{padding:42px 0}
   .wrap{max-width:610px}
   .portrait{margin:0 auto 10px;width:92%;max-width:440px}
-  .portrait img{height:auto;aspect-ratio:1/1.06}
   .lead{margin:18px 0 24px}
   .location{margin-top:18px}
   .photos{order:1}
@@ -88,7 +86,7 @@ footer a{white-space:nowrap}
 @media(max-width:560px){
   .brand{font-size:19px;column-gap:6px;width:auto}
   .brand small{font-size:8px;letter-spacing:1.4px}
-  .brand img{width:36px;height:36px}
+  .brand img{width:clamp(56px,17vw,74px)}
   nav{font-size:14px;gap:14px 4px}
   nav .btn{font-size:13px;padding:0 10px;min-height:40px;gap:5px}
   nav .btn svg{width:17px}
@@ -146,7 +144,7 @@ body:has(#map[open]){overflow:hidden}
 .service details p{font-size:16px;margin-top:8px}
 .service .book{background:#e6f0e9;padding:clamp(18px,4vw,32px);border:0;border-radius:15px;margin-bottom:25px}
 .book .actions{margin-top:20px}
-@media(min-width:821px) and (max-width:1100px){nav{gap:12px;font-size:14px}.brand{font-size:20px}nav .btn{padding:0 12px}}
+@media(min-width:821px) and (max-width:1100px){nav{gap:12px;font-size:14px}.brand{font-size:20px;column-gap:9px}.brand img{width:72px}nav .btn{padding:0 12px}}
 @media(max-width:900px){
  nav.wrap{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0}
  nav .brand{width:auto;order:-2}
