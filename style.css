@@ -68,6 +68,9 @@ td{text-align:right}
 footer{padding:24px 0;justify-content:space-between;font-size:14px}
 footer>a,footer a[href^="tel:"]{white-space:nowrap}
 footer address{margin:4px 0}
+.social{display:flex;gap:22px;flex:none}
+.social a{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:600;text-decoration:none}
+.social a:hover,.social a:focus-visible{text-decoration:underline}
 .contact iframe{display:block;width:100%;height:220px;border:0;border-radius:12px;margin-top:24px}
 @media(max-width:980px){
   nav{gap:18px}
