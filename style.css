@@ -180,3 +180,21 @@ body:has(#map[open]){overflow:hidden}
 @media(max-width:355px){.language svg{display:none}.brand{font-size:17px}nav .links{font-size:12px}}
 @media(max-width:900px){nav .links{gap:8px}.hero .actions .btn{flex:auto}}
 @media(max-width:560px){.hero .actions .btn{width:100%}.hero .actions .outline{order:-1;background:var(--ink);color:white}.hero .actions a:first-child{background:transparent;color:var(--ink)}}
+
+/* Keyboard focus and touch targets */
+.skip:focus{z-index:2;top:8px}
+:focus-visible{outline-color:var(--accent)}
+#contatti :focus-visible{outline-color:#ffc17e}
+#documenti{scroll-margin-top:16px}
+.service .office a{display:inline-block;margin-right:16px}
+.service summary{line-height:1.45}
+.service details p a{color:var(--ink)}
+.service h1,.service h2{text-wrap:balance}
+@media(max-width:900px){
+  nav .links a,.service .office a{display:inline-flex;align-items:center;min-height:40px}
+  nav.wrap{row-gap:6px;padding-bottom:6px}
+  .service .office{display:flex;flex-wrap:wrap;gap:0 4px}
+  .service details{padding:0 16px}
+  .service details summary{padding:14px 0}
+  .service details p{margin:0 0 16px}
+}
